@@ -29,4 +29,6 @@ router.get('/',async (req, res) => {
   res.status.send(error.message);
   }
 })
+
+//Exporting the router 
 module.exports = router;
